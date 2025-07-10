@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daxon - Professional Portfolio</title>
+    <!-- <link href="./styles.css" rel="stylesheet"> --> <!-- Commented out local styles -->
+    <script src="https://cdn.tailwindcss.com"></script> <!-- Added Tailwind CDN -->
+</head>
+<body class="bg-gray-100 text-gray-900">
+    <header class="bg-white shadow">
+        <nav class="container mx-auto px-6 py-3">
+            <div class="flex items-center justify-between">
+                <div class="text-xl font-semibold text-gray-700">
+                    <a href="#" class="text-gray-800 hover:text-blue-500">Daxon</a>
+                </div>
+                <div>
+                    <a href="#about" class="px-3 py-2 text-gray-700 hover:text-blue-500">About</a>
+                    <a href="#services" class="px-3 py-2 text-gray-700 hover:text-blue-500">Services</a>
+                    <a href="#portfolio" class="px-3 py-2 text-gray-700 hover:text-blue-500">Portfolio</a>
+                    <a href="#contact" class="px-3 py-2 text-gray-700 hover:text-blue-500">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-8">
+        <section id="hero" class="text-center py-16">
+            <h1 class="text-5xl font-bold text-gray-800">Welcome to Daxon's Portfolio</h1>
+            <p class="mt-4 text-xl text-gray-600">Showcasing professional skills and projects.</p>
+            <a href="#contact" class="mt-8 inline-block bg-blue-500 text-white text-lg font-semibold px-6 py-3 rounded hover:bg-blue-600">Get in Touch</a>
+        </section>
+
+        <!-- Placeholder sections -->
+        <section id="about" class="py-16 bg-white shadow rounded-lg my-8 p-8 scroll-mt-20">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">About Me</h2>
+            <div class="max-w-3xl mx-auto text-gray-600 text-lg space-y-4">
+                <p>Hello! I'm Daxon, a passionate and results-oriented professional with a strong background in [mention your primary field, e.g., software development, web design, data science]. I thrive on tackling complex challenges and transforming innovative ideas into tangible solutions.</p>
+                <p>With [X] years of experience in the industry, I have honed my skills in [mention 2-3 key skills or technologies, e.g., JavaScript, Python, UI/UX design]. My approach is always client-focused, aiming to deliver high-quality work that not only meets but exceeds expectations.</p>
+                <p>When I'm not immersed in projects, I enjoy [mention a hobby or interest, e.g., exploring new technologies, contributing to open-source projects, hiking]. I believe in continuous learning and am always eager to expand my knowledge and skill set.</p>
+            </div>
+        </section>
+
+        <section id="services" class="py-16 my-8 p-8 scroll-mt-20">
+            <h2 class="text-3xl font-bold text-gray-800 mb-10 text-center">Services I Offer</h2>
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">Web Development</h3>
+                    <p class="text-gray-600">Creating responsive and dynamic websites using modern technologies like HTML, CSS, JavaScript, and frameworks such as React or Vue.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">UI/UX Design</h3>
+                    <p class="text-gray-600">Designing intuitive and engaging user interfaces with a focus on user experience, wireframing, prototyping, and visual design.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">Consultation</h3>
+                    <p class="text-gray-600">Providing expert advice and strategies for your digital projects, helping you make informed decisions and achieve your goals.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="py-16 bg-white shadow rounded-lg my-8 p-8 scroll-mt-20">
+            <h2 class="text-3xl font-bold text-gray-800 mb-10 text-center">My Portfolio</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Portfolio Item 1 -->
+                <div class="bg-gray-50 p-4 rounded-lg shadow hover:shadow-lg transition-shadow">
+                    <div class="bg-gray-300 h-48 w-full rounded mb-4 animate-pulse"></div> <!-- Placeholder for image -->
+                    <h3 class="text-lg font-semibold text-blue-600 mb-1">Project Alpha</h3>
+                    <p class="text-sm text-gray-600">A brief description of Project Alpha, highlighting the technologies used and its impact.</p>
+                </div>
+                <!-- Portfolio Item 2 -->
+                <div class="bg-gray-50 p-4 rounded-lg shadow hover:shadow-lg transition-shadow">
+                    <div class="bg-gray-300 h-48 w-full rounded mb-4 animate-pulse"></div> <!-- Placeholder for image -->
+                    <h3 class="text-lg font-semibold text-blue-600 mb-1">Project Beta</h3>
+                    <p class="text-sm text-gray-600">Details about Project Beta, focusing on the problem it solved and the solutions implemented.</p>
+                </div>
+                <!-- Portfolio Item 3 -->
+                <div class="bg-gray-50 p-4 rounded-lg shadow hover:shadow-lg transition-shadow">
+                    <div class="bg-gray-300 h-48 w-full rounded mb-4 animate-pulse"></div> <!-- Placeholder for image -->
+                    <h3 class="text-lg font-semibold text-blue-600 mb-1">Project Gamma</h3>
+                    <p class="text-sm text-gray-600">An overview of Project Gamma, its features, and the positive outcomes or feedback received.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-16 my-8 p-8 scroll-mt-20">
+            <h2 class="text-3xl font-bold text-gray-800 mb-10 text-center">Contact Me</h2>
+            <form id="contactForm" class="space-y-6 max-w-xl mx-auto bg-white p-8 rounded-lg shadow-lg">
+                <div>
+                    <label for="name" class="block text-gray-700 font-medium">Name</label>
+                    <input type="text" id="name" name="name" class="w-full mt-1 p-2 border border-gray-300 rounded">
+                </div>
+                <div>
+                    <label for="email" class="block text-gray-700">Email</label>
+                    <input type="email" id="email" name="email" class="w-full mt-1 p-2 border border-gray-300 rounded">
+                </div>
+                <div>
+                    <label for="message" class="block text-gray-700">Message</label>
+                    <textarea id="message" name="message" rows="4" class="w-full mt-1 p-2 border border-gray-300 rounded"></textarea>
+                </div>
+                <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center py-6 mt-12">
+        <p>&copy; 2024 Daxon. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Basic Form Validation
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const name = document.getElementById('name').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const message = document.getElementById('message').value.trim();
+                let isValid = true;
+                let errors = [];
+
+                if (name === '') {
+                    isValid = false;
+                    errors.push('Name is required.');
+                    // Add error styling/message for name field if desired
+                }
+                if (email === '') {
+                    isValid = false;
+                    errors.push('Email is required.');
+                } else if (!/\S+@\S+\.\S+/.test(email)) {
+                    isValid = false;
+                    errors.push('Email is invalid.');
+                }
+                if (message === '') {
+                    isValid = false;
+                    errors.push('Message is required.');
+                }
+
+                if (isValid) {
+                    // In a real application, you would submit the form data here
+                    alert('Form submitted successfully! (This is a demo)');
+                    contactForm.reset();
+                } else {
+                    alert('Please correct the following errors:\n' + errors.join('\n'));
+                }
+            });
+        }
+    </script>
+</body>
+</html>
